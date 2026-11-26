@@ -1574,7 +1574,7 @@ static int scope_button_count = sizeof( scope_buttons ) / sizeof( int );
 
 #define MACS_RIFLE_TRIGGER 2
 
-#define BTN_POINTER (BTN_LAST + 1)
+#define BTN_POINTER 0x90
 #define BTN_POINTER2 (BTN_POINTER + 1)
 
 
